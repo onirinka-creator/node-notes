@@ -23,9 +23,9 @@ yargs.command({
   describe: "List all notes",
   async handler() {
     const notes = await getNotes();
-    console.log(chalk.bgBlue("Here is the list of notes:"));
+    console.log(chalk.bgGreen("Here is the list of notes:"));
     notes.forEach((note) => {
-      console.log(chalk.bgWhite(note.id), chalk.blue(note.title));
+      console.log(chalk.bgBlue(note.id), chalk.blue(note.title));
     });
   },
 });
