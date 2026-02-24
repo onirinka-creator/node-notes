@@ -24,8 +24,16 @@ async function removeNote(id) {
   const filtered = notes.filter((note) => note.id !== id);
   await fs.writeFile(notesPath, JSON.stringify(filtered));
 }
+
+async function editNote(id, title) {
+  const notes = await getNotes();
+  const note = notes.find((note) => note.id === id);
+  note.title = title;
+  await fs.writeFile(notesPath, JSON.stringify(notes));
+}
 module.exports = {
   addNote,
   removeNote,
+  editNote,
   getNotes,
 };

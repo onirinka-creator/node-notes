@@ -4,7 +4,8 @@
   "description": "Simple app to write your notes.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "serve": "nodemon index.js"
   },
   "keywords": [
     "nodejs",
@@ -15,8 +16,13 @@
   "author": "onirinka-creator <onirinka.job@gmail.com>",
   "license": "ISC",
   "dependencies": {
-    "@types/yargs": "^17.0.4",
     "chalk": "^4.1.2",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
     "yargs": "^17.2.1"
+  },
+  "devDependencies": {
+    "@types/yargs": "^17.0.4",
+    "nodemon": "^3.1.14"
   }
 }
